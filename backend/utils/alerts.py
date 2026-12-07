@@ -1,4 +1,3 @@
-"""Budget alert rules."""
 from typing import Optional
 
 WARNING_RATIO = 0.8  # warn at 80% of the budget

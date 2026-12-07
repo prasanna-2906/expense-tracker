@@ -1,4 +1,3 @@
-"""Business Logic Layer: combines expenses and budgets into the monthly summary and alerts."""
 from models.budget_model import Alert, CategorySummary, MonthlySummary
 from models.expense_model import Category
 from utils import alerts

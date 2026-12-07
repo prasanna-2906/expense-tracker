@@ -1,4 +1,3 @@
-"""Business Logic Layer for budgets."""
 from models.budget_model import BudgetIn, BudgetOut
 from utils.errors import NotFoundError
 from utils.helpers import validate_month

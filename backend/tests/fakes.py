@@ -1,4 +1,3 @@
-"""In-memory stand-ins for the repositories, so business logic is tested without MongoDB."""
 from itertools import count
 
 

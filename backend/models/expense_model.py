@@ -1,4 +1,3 @@
-"""Pydantic schemas for expenses (request validation and response shape)."""
 from datetime import date as date_type
 from enum import Enum
 from typing import Optional

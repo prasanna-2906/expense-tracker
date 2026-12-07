@@ -1,4 +1,3 @@
-"""Pydantic schemas for budgets and the monthly summary."""
 from typing import Optional
 
 from pydantic import BaseModel, Field, field_validator

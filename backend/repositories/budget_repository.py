@@ -1,4 +1,3 @@
-"""Data Access Layer: the only place that talks to the 'budgets' collection."""
 from typing import Optional
 
 from bson import ObjectId

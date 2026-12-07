@@ -1,4 +1,3 @@
-"""Application settings, read from environment variables (.env supported)."""
 import os
 
 from dotenv import load_dotenv

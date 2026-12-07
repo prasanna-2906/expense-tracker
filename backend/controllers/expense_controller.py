@@ -1,4 +1,3 @@
-"""Business Logic Layer for expenses."""
 from typing import Optional
 
 from models.expense_model import ExpenseIn, ExpenseOut

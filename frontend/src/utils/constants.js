@@ -1,4 +1,3 @@
-// Must match the Category enum in backend/models/expense_model.py
 export const CATEGORIES = [
   "Food",
   "Transport",

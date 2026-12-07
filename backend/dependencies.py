@@ -1,4 +1,3 @@
-"""Wires repositories into controllers (simple dependency injection for FastAPI)."""
 from controllers.budget_controller import BudgetController
 from controllers.expense_controller import ExpenseController
 from controllers.summary_controller import SummaryController

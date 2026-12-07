@@ -1,4 +1,3 @@
-"""Presentation edge of the API: HTTP in, HTTP out. No business logic here."""
 from typing import Optional
 
 from fastapi import APIRouter, Depends, Query, Response, status

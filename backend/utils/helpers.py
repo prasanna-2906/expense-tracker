@@ -1,4 +1,3 @@
-"""Small, framework-independent helpers."""
 import re
 from datetime import datetime
 
@@ -19,5 +18,4 @@ def current_month() -> str:
 
 
 def month_range(month: str) -> tuple[str, str]:
-    """Inclusive ISO-date bounds. Dates are stored as 'YYYY-MM-DD' strings, so string compare works."""
     return f"{month}-01", f"{month}-31"

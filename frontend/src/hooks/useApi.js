@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
 
-/** Runs `fetcher` on mount and whenever `deps` change. Returns { data, loading, error, reload }. */
 export function useApi(fetcher, deps = []) {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -18,7 +17,6 @@ export function useApi(fetcher, deps = []) {
     return () => {
       cancelled = true;
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [...deps, tick]);
 
   const reload = useCallback(() => setTick((t) => t + 1), []);

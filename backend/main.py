@@ -1,4 +1,3 @@
-"""App entry point: wires middleware, routers, and error handling."""
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Request

@@ -2,7 +2,6 @@ import { formatCurrency } from "../utils/format.js";
 
 const LABELS = { ok: "On track", warning: "Close to limit", exceeded: "Over budget", no_budget: "No budget set" };
 
-// The tick at 80% marks where the warning alert starts.
 export default function BudgetBar({ row }) {
   const { category, spent, limit, percent, status } = row;
   const width = Math.min(percent ?? 0, 100);
