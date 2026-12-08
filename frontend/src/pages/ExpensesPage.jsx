@@ -62,7 +62,7 @@ export default function ExpensesPage() {
 
       {editing && (
         <Modal title={editing.id ? "Edit expense" : "Add expense"} onClose={() => setEditing(null)}>
-          <ExpenseForm initial={editing.id ? editing : null} onSubmit={handleSave} onCancel={() => setEditing(null)} />
+          <ExpenseForm initial={editing.id ? editing : null} defaultMonth={month} onSubmit={handleSave} onCancel={() => setEditing(null)} />
         </Modal>
       )}
     </>
